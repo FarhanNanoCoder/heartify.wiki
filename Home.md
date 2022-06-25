@@ -1,2 +1,2 @@
 Welcome to the heartify wiki!
-* hello
+* Initial setup Phase: 1
